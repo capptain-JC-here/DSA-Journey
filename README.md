@@ -7,6 +7,7 @@ My C++ solutions to LeetCode problems, documenting my DSA practice, problem-solv
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/capptain-JC-here/DSA-Journey/tree/master/0056-merge-intervals) |
+| [0057-insert-interval](https://github.com/capptain-JC-here/DSA-Journey/tree/master/0057-insert-interval) |
 | [1695-maximum-erasure-value](https://github.com/capptain-JC-here/DSA-Journey/tree/master/1695-maximum-erasure-value) |
 ## Hash Table
 |  |
