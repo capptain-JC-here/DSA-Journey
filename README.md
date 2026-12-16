@@ -10,6 +10,7 @@ My C++ solutions to LeetCode problems, documenting my DSA practice, problem-solv
 | [0057-insert-interval](https://github.com/capptain-JC-here/DSA-Journey/tree/master/0057-insert-interval) |
 | [0496-next-greater-element-i](https://github.com/capptain-JC-here/DSA-Journey/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/capptain-JC-here/DSA-Journey/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/capptain-JC-here/DSA-Journey/tree/master/0739-daily-temperatures) |
 | [0986-interval-list-intersections](https://github.com/capptain-JC-here/DSA-Journey/tree/master/0986-interval-list-intersections) |
 | [1695-maximum-erasure-value](https://github.com/capptain-JC-here/DSA-Journey/tree/master/1695-maximum-erasure-value) |
 ## Hash Table
@@ -48,6 +49,7 @@ My C++ solutions to LeetCode problems, documenting my DSA practice, problem-solv
 | [0020-valid-parentheses](https://github.com/capptain-JC-here/DSA-Journey/tree/master/0020-valid-parentheses) |
 | [0496-next-greater-element-i](https://github.com/capptain-JC-here/DSA-Journey/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/capptain-JC-here/DSA-Journey/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/capptain-JC-here/DSA-Journey/tree/master/0739-daily-temperatures) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/capptain-JC-here/DSA-Journey/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
 |  |
@@ -58,4 +60,5 @@ My C++ solutions to LeetCode problems, documenting my DSA practice, problem-solv
 | ------- |
 | [0496-next-greater-element-i](https://github.com/capptain-JC-here/DSA-Journey/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/capptain-JC-here/DSA-Journey/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/capptain-JC-here/DSA-Journey/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
