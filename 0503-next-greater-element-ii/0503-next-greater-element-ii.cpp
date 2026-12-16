@@ -9,7 +9,9 @@ public:
                 result[pocket.top()]=nums[i%n];
                 pocket.pop();
             }
-            pocket.push(i%n);
+            if(i < n){
+            pocket.push(i);
+            }
         }
         return result;
     }
