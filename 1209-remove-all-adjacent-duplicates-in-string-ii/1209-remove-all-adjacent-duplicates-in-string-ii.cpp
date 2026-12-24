@@ -3,23 +3,17 @@ public:
     string removeDuplicates(string s, int k) {
         stack<pair<char,int>> pocket;
         string result;
-        for(int i=0;i<s.size();i++){
-            int counter=1;
-            if(pocket.empty()){
-                pocket.push({s[i],1});
-                continue;
-            }
-            while(!pocket.empty() && s[i]==pocket.top().first){
-                counter+=pocket.top().second;
-                pocket.pop();
-                if(counter == k){
-                    counter=0;
-                    break;
+        for (int i = 0; i < s.size(); i++) {
+            if (!pocket.empty() && s[i] == pocket.top().first) {
+                pocket.top().second++;
+
+                if (pocket.top().second == k) {
+                    pocket.pop();
                 }
             }
-            if(!(counter == 0)){
-                pocket.push({s[i],counter});
-            } 
+            else {
+                pocket.push({s[i], 1});
+            }
         }
         while(!pocket.empty()){
             char c=pocket.top().first;
