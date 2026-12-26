@@ -12,7 +12,8 @@ public:
                             pocket.pop();
                         }  
                     }else if(name == "."){
-                        ;
+                        name.clear();
+                        continue;
                     }
                     else{
                         reverse(name.begin(),name.end());
